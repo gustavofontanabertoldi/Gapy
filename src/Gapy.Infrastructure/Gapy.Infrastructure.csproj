@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Gapy.Infrastructure</AssemblyName>
+    <RootNamespace>Gapy.Infrastructure</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Gapy.Domain/Gapy.Domain.csproj" />
+    <ProjectReference Include="../Gapy.Application/Gapy.Application.csproj" />
+  </ItemGroup>
+</Project>

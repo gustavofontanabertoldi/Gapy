@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="Gapy.Desktop.Views.MainWindow"
+        Title="Gapy — Finanças pessoais"
+        Width="900"
+        Height="600"
+        MinWidth="640"
+        MinHeight="420">
+  <Grid RowDefinitions="Auto,*" Margin="32">
+    <StackPanel Spacing="8">
+      <TextBlock FontSize="28" FontWeight="SemiBold" Text="Gapy" />
+      <TextBlock FontSize="16" Text="{Binding WelcomeMessage}" />
+    </StackPanel>
+    <Border Grid.Row="1"
+            Margin="0,28,0,0"
+            Padding="24"
+            CornerRadius="8"
+            Background="{DynamicResource ThemeControlLowBrush}">
+      <StackPanel Spacing="10" VerticalAlignment="Center">
+        <TextBlock FontSize="20" FontWeight="SemiBold" Text="Estrutura inicial pronta" />
+        <TextBlock TextWrapping="Wrap"
+                   Text="O próximo passo é decidir e implementar o armazenamento seguro antes de importar ou persistir dados financeiros." />
+      </StackPanel>
+    </Border>
+  </Grid>
+</Window>

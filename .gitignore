@@ -1,0 +1,35 @@
+# Build output
+**/bin/
+**/obj/
+.artifacts/
+artifacts/
+
+# IDE and local tooling
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+
+# Local application data and secrets
+*.env
+*.env.*
+!.env.example
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.bak
+*.csv
+!tests/Fixtures/csv/*.csv
+*.ofx
+*.qfx
+*.qif
+*.pem
+*.key
+*.asc
+*.p12
+*.pfx
+*.keystore
+*.snupkg

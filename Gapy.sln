@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gapy.Domain", "src\Gapy.Domain\Gapy.Domain.csproj", "{1D7C0A90-BC51-4E43-88DF-C02F4F4CF1D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gapy.Application", "src\Gapy.Application\Gapy.Application.csproj", "{69D06753-2788-4053-A87C-B6519382016A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gapy.Infrastructure", "src\Gapy.Infrastructure\Gapy.Infrastructure.csproj", "{F18D03FA-D590-447C-9E81-AB6C0CC1D3D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gapy.Desktop", "src\Gapy.Desktop\Gapy.Desktop.csproj", "{EA7A7B1D-2A1F-46D1-BB06-3FBBAA48243A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D7C0A90-BC51-4E43-88DF-C02F4F4CF1D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D7C0A90-BC51-4E43-88DF-C02F4F4CF1D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D7C0A90-BC51-4E43-88DF-C02F4F4CF1D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D7C0A90-BC51-4E43-88DF-C02F4F4CF1D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{69D06753-2788-4053-A87C-B6519382016A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69D06753-2788-4053-A87C-B6519382016A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69D06753-2788-4053-A87C-B6519382016A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69D06753-2788-4053-A87C-B6519382016A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F18D03FA-D590-447C-9E81-AB6C0CC1D3D9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F18D03FA-D590-447C-9E81-AB6C0CC1D3D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F18D03FA-D590-447C-9E81-AB6C0CC1D3D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F18D03FA-D590-447C-9E81-AB6C0CC1D3D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA7A7B1D-2A1F-46D1-BB06-3FBBAA48243A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA7A7B1D-2A1F-46D1-BB06-3FBBAA48243A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA7A7B1D-2A1F-46D1-BB06-3FBBAA48243A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA7A7B1D-2A1F-46D1-BB06-3FBBAA48243A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Gapy.Application</AssemblyName>
+    <RootNamespace>Gapy.Application</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Gapy.Domain/Gapy.Domain.csproj" />
+  </ItemGroup>
+</Project>
